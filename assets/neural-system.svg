@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Manan Modi — 3D neural portfolio system</title>
+<desc id="desc">A graphite and mint three-dimensional neural network connecting six public software projects around a central portfolio core. Click the image to explore the interactive system.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d0b"/><stop offset=".55" stop-color="#121b16"/><stop offset="1" stop-color="#080e0c"/></linearGradient>
+  <radialGradient id="core"><stop stop-color="#f3ffd8"/><stop offset=".18" stop-color="#d6f4a0"/><stop offset=".48" stop-color="#83bd79"/><stop offset="1" stop-color="#244332"/></radialGradient>
+  <radialGradient id="node"><stop stop-color="#f1ffdb"/><stop offset=".35" stop-color="#b9e58d"/><stop offset="1" stop-color="#5d916c"/></radialGradient>
+  <linearGradient id="wire" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d4f29a" stop-opacity=".8"/><stop offset="1" stop-color="#71b69a" stop-opacity=".12"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a5b8aa" stroke-opacity=".055"/></pattern>
+  <filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+<path d="M0 350H1200" stroke="#8ba493" stroke-opacity=".14"/>
+<path d="M0 351H470" stroke="#c7ed8e" stroke-width="2"/>
+<g transform="translate(76 62)">
+  <rect width="8" height="8" rx="2" fill="#c7ed8e"/>
+  <text x="22" y="9" fill="#9eafa3" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3.3">INDEPENDENT SOFTWARE BUILDER  /  INDIA</text>
+  <text x="0" y="105" fill="#f1f5ee" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="760" letter-spacing="-2.8">MANAN MODI</text>
+  <text x="3" y="150" fill="#c7ed8e" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2.4">ONE PORTFOLIO. CONNECTED SYSTEMS.</text>
+  <text x="4" y="190" fill="#a1b0a5" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="1.2">AI SYSTEMS  ·  DEVELOPER TOOLS  ·  DESKTOP SOFTWARE</text>
+  <g transform="translate(0 248)">
+    <text x="0" y="0" fill="#d9e8d4" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5">54 NODES</text>
+    <path d="M105 -5H143" stroke="#52685a"/>
+    <text x="157" y="0" fill="#d9e8d4" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5">100 CONNECTIONS</text>
+    <path d="M321 -5H359" stroke="#52685a"/>
+    <text x="373" y="0" fill="#d9e8d4" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5">06 PROJECTS</text>
+  </g>
+  <text x="0" y="306" fill="#788b7d" font-family="Consolas,monospace" font-size="11" letter-spacing="1.7">EXPLORE  →  CONNECT  →  BUILD  →  REFINE</text>
+</g>
+<g transform="translate(855 210)">
+  <ellipse rx="218" ry="143" fill="none" stroke="#86aa8d" stroke-opacity=".18" stroke-width="1" transform="rotate(-18)"/>
+  <ellipse rx="192" ry="112" fill="none" stroke="#a9cf9b" stroke-opacity=".25" stroke-width="1" transform="rotate(38)"/>
+  <ellipse rx="162" ry="82" fill="none" stroke="#a9cf9b" stroke-opacity=".2" stroke-width="1" transform="rotate(78)"/>
+  <ellipse rx="225" ry="55" fill="none" stroke="#c1e8a1" stroke-opacity=".18" stroke-width="1" transform="rotate(-62)"/>
+  <g fill="none" stroke="url(#wire)" stroke-width="1.25">
+    <path d="M-158 -84L-80 -122L0 -91L92 -130L166 -72L180 30L108 112L8 132L-93 104L-178 28Z"/>
+    <path d="M-158 -84L-93 104M-80 -122L108 112M0 -91L8 132M92 -130L-93 104M166 -72L-178 28M180 30L-80 -122"/>
+    <path d="M-158 -84L0 -91L166 -72M-178 28L8 132L180 30M-93 104L92 -130"/>
+    <path d="M-80 -122L-8 -18L0 -91M92 -130L24 -20L166 -72M-158 -84L-16 27L-178 28M180 30L24 -20L108 112M-93 104L-16 27L8 132"/>
+    <path d="M-8 -18L24 -20L-16 27L-8 -18" stroke="#d8f6a9" stroke-opacity=".7"/>
+  </g>
+  <g fill="#bfe99a" opacity=".18" filter="url(#glow)">
+    <circle cx="0" cy="0" r="66"/><circle cx="-158" cy="-84" r="19"/><circle cx="166" cy="-72" r="20"/><circle cx="108" cy="112" r="18"/>
+  </g>
+  <g fill="url(#node)" stroke="#d9f5b6" stroke-opacity=".8" stroke-width="1">
+    <circle cx="-158" cy="-84" r="7"/><circle cx="-80" cy="-122" r="6"/><circle cx="0" cy="-91" r="6"/>
+    <circle cx="92" cy="-130" r="7"/><circle cx="166" cy="-72" r="8"/><circle cx="180" cy="30" r="6"/>
+    <circle cx="108" cy="112" r="8"/><circle cx="8" cy="132" r="6"/><circle cx="-93" cy="104" r="7"/>
+    <circle cx="-178" cy="28" r="6"/><circle cx="-8" cy="-18" r="5"/><circle cx="24" cy="-20" r="5"/><circle cx="-16" cy="27" r="5"/>
+  </g>
+  <circle r="52" fill="#c7ed8e" opacity=".14" filter="url(#glow)"/>
+  <circle r="34" fill="url(#core)" stroke="#e5f9c9" stroke-width="1.5"/>
+  <circle r="20" fill="#18291d" stroke="#d5f4a5" stroke-opacity=".8"/>
+  <circle r="8" fill="#e6ffc1"/>
+  <g fill="none" stroke="#d8f4ae" stroke-opacity=".7">
+    <path d="M-32 0H-20M20 0H32M0 -32V-20M0 20V32"/>
+    <circle r="43" stroke-dasharray="2 7"/>
+  </g>
+  <g font-family="Consolas,monospace" font-size="9" fill="#c2d4c0" letter-spacing="1.2">
+    <text x="-207" y="-104">ORVYN</text><text x="-44" y="-151">ZYVANTA</text><text x="117" y="-153">VYRO</text>
+    <text x="187" y="33">MYNOTCH</text><text x="109" y="141">MYNOTCHFR</text><text x="-223" y="50">VIRAL ENGINE</text>
+  </g>
+  <g fill="#d7f3ac"><circle cx="-215" cy="-112" r="2"/><circle cx="-49" cy="-158" r="2"/><circle cx="112" cy="-160" r="2"/><circle cx="179" cy="42" r="2"/><circle cx="101" cy="149" r="2"/><circle cx="-214" cy="59" r="2"/></g>
+</g>
+<text x="1120" y="389" text-anchor="end" fill="#718477" font-family="Consolas,monospace" font-size="10" letter-spacing="1.5">MM / NEURAL SYSTEM 01</text>
+</svg>
