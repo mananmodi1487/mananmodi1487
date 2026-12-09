@@ -75,7 +75,7 @@
 ## Toolkit
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,cs,react,nextjs,tailwind, pytorch,tauri,vite,cmake,git,github&perline=7" alt="Tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,cs,react,nextjs,tailwind,pytorch,tauri,vite,cmake,git,github&perline=7" alt="Tools and technologies" />
 </div>
 
 <p align="center">
