@@ -8,6 +8,11 @@
   <a href="https://orvyn-pearl.vercel.app"><img src="https://img.shields.io/badge/ORVYN-LIVE_PREVIEW-25342b?style=flat-square&labelColor=101715" alt="ORVYN live preview" /></a>
 </div>
 
+<div align="center">
+  <a href="https://mananmodi1487.github.io/mananmodi1487/"><strong>OPEN THE INTERACTIVE 3D SYSTEM ATLAS ↗</strong></a><br />
+  <sub>Explore the whole portfolio or zoom into each repository · drag nodes · orbit · zoom · inspect source files</sub>
+</div>
+
 <br />
 
 <h2 align="center">I turn difficult ideas into useful software.</h2>
@@ -21,7 +26,8 @@
   <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
   <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
   <a href="#engineering-principles">Engineering principles</a> &nbsp;·&nbsp;
-  <a href="#activity">Activity</a>
+  <a href="#activity">Activity</a> &nbsp;·&nbsp;
+  <a href="https://mananmodi1487.github.io/mananmodi1487/">3D System Atlas</a>
 </p>
 
 ---
@@ -116,11 +122,11 @@
 ## Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mananmodi1487/mananmodi1487/output/profile-metrics.svg" alt="Automatically refreshed public repository and primary language metrics" width="100%" />
+  <img src="https://mananmodi1487.github.io/mananmodi1487/profile-metrics.svg" alt="Automatically refreshed public repository and primary language metrics" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mananmodi1487/mananmodi1487/output/github-contribution-grid-snake.svg" alt="GitHub contribution graph animation" width="100%" />
+  <img src="https://mananmodi1487.github.io/mananmodi1487/github-contribution-grid-snake.svg" alt="GitHub contribution graph animation" width="100%" />
 </div>
 
 <p align="center">
