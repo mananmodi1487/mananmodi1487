@@ -108,23 +108,23 @@ def render_svg(repositories: list[dict] | None) -> str:
   <path d="M34 75H1126" stroke="#617268" stroke-opacity=".35"/>
   <path d="M34 75H230" stroke="#b7e36b" stroke-width="2.5"/>
   <text x="36" y="48" fill="#eaf1e7" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2.6">PUBLIC REPOSITORY SNAPSHOT</text>
-  <text x="1123" y="47" fill="#91a095" font-family="Consolas,monospace" font-size="11" text-anchor="end">UPDATED ${now} / UTC</text>
+  <text x="1123" y="47" fill="#91a095" font-family="Consolas,monospace" font-size="11" text-anchor="end">UPDATED {now} / UTC</text>
 
   <rect x="36" y="100" width="250" height="145" rx="13" fill="#0d1411" stroke="#44584a"/>
   <text x="60" y="133" fill="#91a095" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">PUBLIC PROJECTS</text>
-  <text x="58" y="205" fill="#d9f3a5" font-family="Arial,sans-serif" font-size="66" font-weight="700">${project_count}</text>
+  <text x="58" y="205" fill="#d9f3a5" font-family="Arial,sans-serif" font-size="66" font-weight="700">{project_count}</text>
   <text x="60" y="228" fill="#829187" font-family="Arial,sans-serif" font-size="12">first-party repositories</text>
 
   <rect x="306" y="100" width="250" height="145" rx="13" fill="#0d1411" stroke="#44584a"/>
   <text x="330" y="133" fill="#91a095" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">PRIMARY LANGUAGES</text>
-  <text x="328" y="205" fill="#d9f3a5" font-family="Arial,sans-serif" font-size="66" font-weight="700">${language_count}</text>
+  <text x="328" y="205" fill="#d9f3a5" font-family="Arial,sans-serif" font-size="66" font-weight="700">{language_count}</text>
   <text x="330" y="228" fill="#829187" font-family="Arial,sans-serif" font-size="12">across public projects</text>
 
   <rect x="576" y="100" width="548" height="145" rx="13" fill="#0d1411" stroke="#44584a"/>
   <text x="605" y="92" fill="#91a095" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">LANGUAGE BY REPOSITORY</text>
-  ${bars}
+  {bars}
 
-  <text x="36" y="277" fill="#819086" font-family="Arial,sans-serif" font-size="10">${html.escape(footer)}</text>
+  <text x="36" y="277" fill="#819086" font-family="Arial,sans-serif" font-size="10">{html.escape(footer)}</text>
   <text x="1124" y="277" fill="#b7e36b" font-family="Consolas,monospace" font-size="10" text-anchor="end">MANANMODI1487</text>
 </svg>'''
 
