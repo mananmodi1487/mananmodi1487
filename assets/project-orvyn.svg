@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">ORVYN project illustration</title><desc id="d">A stylized dark workspace window with structured navigation and a central composition area.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111a19"/><stop offset="1" stop-color="#18241e"/></linearGradient>
+ <linearGradient id="lime" x2="1" y2="1"><stop stop-color="#d9f2a0"/><stop offset="1" stop-color="#83bd69"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#26352d"/><stop offset="1" stop-color="#121a17"/></linearGradient>
+ <filter id="sh"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+<path d="M0 340H1200" stroke="#88a17e" opacity=".15"/>
+<circle cx="1020" cy="70" r="170" fill="#a9d777" opacity=".07" filter="url(#sh)"/>
+<text x="64" y="58" fill="#a7c98d" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">01 / WORKSPACE FOUNDATION</text>
+<text x="64" y="105" fill="#f3f5ef" font-family="Arial,sans-serif" font-size="36" font-weight="700">ORVYN</text>
+<text x="64" y="137" fill="#aab8ac" font-family="Arial,sans-serif" font-size="17">A structured foundation for a focused AI workspace.</text>
+<g transform="translate(515 42)">
+ <rect x="0" y="0" width="610" height="340" rx="18" fill="#080e0c" opacity=".55"/>
+ <rect x="0" y="0" width="610" height="340" rx="18" fill="url(#glass)" stroke="#607765" stroke-opacity=".65"/>
+ <path d="M1 48H609" stroke="#718273" opacity=".26"/>
+ <circle cx="25" cy="24" r="5" fill="#badb8c"/><circle cx="44" cy="24" r="5" fill="#60766a"/><circle cx="63" cy="24" r="5" fill="#60766a"/>
+ <rect x="17" y="66" width="130" height="254" rx="9" fill="#111a16" stroke="#475b4b" stroke-opacity=".5"/>
+ <rect x="31" y="82" width="84" height="9" rx="4" fill="#d3ec9c" opacity=".88"/>
+ <rect x="31" y="111" width="94" height="7" rx="3" fill="#788b7c" opacity=".7"/>
+ <rect x="31" y="133" width="76" height="7" rx="3" fill="#788b7c" opacity=".48"/>
+ <rect x="31" y="155" width="91" height="7" rx="3" fill="#788b7c" opacity=".48"/>
+ <rect x="31" y="194" width="90" height="44" rx="7" fill="#23342a" stroke="#6b8d62"/>
+ <circle cx="47" cy="216" r="5" fill="#b7e36b"/>
+ <rect x="59" y="212" width="48" height="7" rx="3" fill="#bed2ba" opacity=".8"/>
+ <rect x="166" y="66" width="426" height="42" rx="9" fill="#111b16" stroke="#536a56" stroke-opacity=".55"/>
+ <circle cx="188" cy="87" r="5" fill="#b7e36b"/>
+ <rect x="204" y="83" width="155" height="7" rx="3" fill="#a9b7aa" opacity=".7"/>
+ <rect x="166" y="124" width="426" height="136" rx="12" fill="#18251d" stroke="#586d59" stroke-opacity=".65"/>
+ <text x="190" y="158" fill="#e8f2e3" font-family="Arial,sans-serif" font-size="18" font-weight="600">A clear place to think.</text>
+ <rect x="190" y="177" width="248" height="7" rx="3" fill="#819183" opacity=".7"/>
+ <rect x="190" y="193" width="300" height="7" rx="3" fill="#819183" opacity=".48"/>
+ <rect x="190" y="222" width="96" height="23" rx="6" fill="url(#lime)"/>
+ <text x="205" y="238" fill="#142016" font-family="Arial,sans-serif" font-size="10" font-weight="700">GET STARTED</text>
+ <rect x="166" y="275" width="426" height="45" rx="9" fill="#0d1511" stroke="#536a56" stroke-opacity=".55"/>
+ <rect x="183" y="293" width="275" height="8" rx="4" fill="#77877a" opacity=".55"/>
+ <circle cx="561" cy="297" r="12" fill="#b8dc86"/>
+ <path d="M557 297L561 293L565 297L561 301Z" fill="#203422"/>
+</g>
+<text x="64" y="380" fill="#8fa08f" font-family="Consolas,monospace" font-size="13" letter-spacing="2">NEXT.JS  /  TYPESCRIPT  /  TAILWIND CSS</text>
+</svg>
