@@ -293,7 +293,7 @@ function updateDetail(){
   var link=document.getElementById("nodeSource");
   link.textContent=n.source+" ↗";
   if(n.source && n.source.indexOf("https://")===0) link.href=n.source;
-  else link.href=n.repoUrl+"/blob/main/"+n.source;
+  else link.href=n.repoUrl+(n.source.endsWith("/")?"/tree/main/":"/blob/main/")+n.source;
   link.target="_blank";
   link.rel="noopener";
 }
@@ -312,7 +312,7 @@ function rotatePoint(p){
   var x=p.x*cy-p.z*sy;
   var z1=p.x*sy+p.z*cy;
   var y=p.y*cx-z1*sx;
-  var z=y===0?z1:p.y*sx+z1*cx;
+  var z=p.y*sx+z1*cx;
   var camera=1580;
   var perspective=camera/(camera+z);
   var scale=baseScale*zoom*perspective;
@@ -372,7 +372,7 @@ function draw(){
     ctx.beginPath();
     ctx.moveTo(item.a.x,item.a.y);
     ctx.lineTo(item.b.x,item.b.y);
-    ctx.strokeStyle=highlighted?"rgba(198,235,143,.72)":"rgba(130,164,132,"+(fade*(searchMatches.size?.65:.48))+")";
+    ctx.strokeStyle=highlighted?"rgba(198,235,143,.72)":"rgba(130,164,132,"+(fade*(searchMatches.size ? 0.65 : 0.48))+")";
     ctx.lineWidth=highlighted?1.65:0.8;
     ctx.stroke();
     if(!reducedMotion && highlighted){
@@ -497,6 +497,11 @@ canvas.addEventListener("pointermove",function(e){
 function endPointer(e){
   pointers.delete(e.pointerId);
   if(pointers.size<2)lastPinch=0;
+  if(pointers.size===1){
+    var remaining=Array.from(pointers.values())[0];
+    gesture={type:"orbit",start:remaining};
+    lastPointer=remaining;
+  }
   if(pointers.size===0){
     gesture=null;
     canvas.classList.remove("dragging");
