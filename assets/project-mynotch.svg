@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">MyNotchFR project illustration</title><desc id="d">A desktop interface concept showing a floating notch control and a media panel.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101615"/><stop offset="1" stop-color="#1b2521"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#d9f2a0"/><stop offset="1" stop-color="#82bd69"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#2a3731"/><stop offset="1" stop-color="#111815"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+<circle cx="850" cy="170" r="210" fill="#7db789" opacity=".06" filter="url(#shadow)"/>
+<text x="64" y="58" fill="#a7c98d" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">03 / WINDOWS DESKTOP EXPERIENCE</text>
+<text x="64" y="105" fill="#f3f5ef" font-family="Arial,sans-serif" font-size="36" font-weight="700">MYNOTCHFR</text>
+<text x="64" y="137" fill="#aab8ac" font-family="Arial,sans-serif" font-size="17">Small details, always within reach.</text>
+<g transform="translate(565 40)">
+ <rect x="0" y="0" width="560" height="330" rx="16" fill="#0d1512" stroke="#607568" stroke-opacity=".65"/>
+ <rect x="12" y="12" width="536" height="306" rx="11" fill="#1d2923"/>
+ <path d="M12 12H548V318H12Z" fill="#314739" opacity=".18"/>
+ <g opacity=".35" stroke="#b2c5ad" fill="none">
+  <path d="M12 70L548 318M120 12L548 210M12 205L245 318"/>
+  <path d="M12 120L470 318M200 12L548 240"/>
+ </g>
+ <rect x="182" y="17" width="196" height="39" rx="19" fill="#050907" stroke="#55675a"/>
+ <circle cx="205" cy="36" r="5" fill="#b8df8a"/>
+ <rect x="222" y="32" width="56" height="7" rx="3" fill="#7e9081"/>
+ <circle cx="355" cy="36" r="5" fill="#b8df8a"/>
+ <rect x="168" y="82" width="224" height="106" rx="16" fill="url(#glass)" stroke="#819580" stroke-opacity=".85"/>
+ <circle cx="218" cy="135" r="30" fill="#455a49" stroke="#b7d88d" stroke-width="2"/>
+ <path d="M210 119L235 135L210 151Z" fill="#d4eea4"/>
+ <text x="260" y="124" fill="#f0f3ea" font-family="Arial,sans-serif" font-size="14" font-weight="600">NOW PLAYING</text>
+ <rect x="260" y="140" width="96" height="6" rx="3" fill="#9aaa98"/>
+ <rect x="260" y="155" width="73" height="5" rx="2" fill="#6c7b6e"/>
+ <rect x="44" y="225" width="145" height="62" rx="12" fill="#17221c" stroke="#6c826e"/>
+ <circle cx="70" cy="256" r="10" fill="#b6da87"/>
+ <rect x="91" y="246" width="76" height="6" rx="3" fill="#b3c3b2"/>
+ <rect x="91" y="260" width="55" height="5" rx="2" fill="#738477"/>
+ <rect x="371" y="218" width="145" height="70" rx="12" fill="#17221c" stroke="#6c826e"/>
+ <path d="M392 254H413M402 243V265" stroke="#b6da87" stroke-width="3" stroke-linecap="round"/>
+ <rect x="425" y="243" width="69" height="6" rx="3" fill="#b3c3b2"/>
+ <rect x="425" y="257" width="49" height="5" rx="2" fill="#738477"/>
+ <rect x="206" y="215" width="130" height="75" rx="11" fill="#18241d" stroke="#5c775f"/>
+ <path d="M225 267L244 247L260 257L282 232L317 267" fill="none" stroke="#b6da87" stroke-width="3"/>
+ <rect x="218" y="225" width="57" height="5" rx="2" fill="#849787"/>
+</g>
+<text x="64" y="380" fill="#8fa08f" font-family="Consolas,monospace" font-size="13" letter-spacing="2">REACT  /  TYPESCRIPT  /  TAURI 2</text>
+</svg>
