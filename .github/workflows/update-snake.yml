@@ -1,4 +1,4 @@
-name: Update contribution snake
+name: Refresh profile visuals
 
 on:
   push:
@@ -11,17 +11,34 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
       - name: Generate contribution graph
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: mananmodi1487
           outputs: dist/github-contribution-grid-snake.svg
 
-      - name: Publish generated SVG
+      - name: Generate repository metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_profile_metrics.py dist/profile-metrics.svg
+
+      - name: Publish generated visuals
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
