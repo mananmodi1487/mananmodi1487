@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-header.svg" alt="Manan Modi — independent software builder" width="100%" />
+  <a href="https://mananmodi1487.github.io/mananmodi1487/"><img src="assets/neural-system.svg" alt="Manan Modi — interactive 3D neural portfolio system: 54 nodes, 100 connections, six public projects" width="100%" /></a>
 </div>
 
 <div align="center">
@@ -9,8 +9,8 @@
 </div>
 
 <div align="center">
-  <a href="https://mananmodi1487.github.io/mananmodi1487/"><strong>OPEN THE INTERACTIVE 3D SYSTEM ATLAS ↗</strong></a><br />
-  <sub>Explore the whole portfolio or zoom into each repository · drag nodes · orbit · zoom · inspect source files</sub>
+  <a href="https://mananmodi1487.github.io/mananmodi1487/"><strong>ENTER THE INTERACTIVE 3D NEURAL SYSTEM ↗</strong></a><br />
+  <sub>Explore the portfolio network · orbit the 3D graph · move nodes · zoom · inspect project modules and source files</sub>
 </div>
 
 <br />
