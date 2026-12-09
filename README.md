@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://mananmodi1487.github.io/mananmodi1487/"><img src="assets/neural-system.svg" alt="Manan Modi — interactive 3D neural portfolio system: 54 nodes, 100 connections, six public projects" width="100%" /></a>
+  <img src="assets/profile-header.svg" alt="Manan Modi — software with intent" width="100%" />
 </div>
 
 <div align="center">
@@ -8,12 +8,7 @@
   <a href="https://orvyn-pearl.vercel.app"><img src="https://img.shields.io/badge/ORVYN-LIVE_PREVIEW-25342b?style=flat-square&labelColor=101715" alt="ORVYN live preview" /></a>
 </div>
 
-<div align="center">
-  <a href="https://mananmodi1487.github.io/mananmodi1487/"><strong>ENTER THE INTERACTIVE 3D NEURAL SYSTEM ↗</strong></a><br />
-  <sub>Explore the portfolio network · orbit the 3D graph · move nodes · zoom · inspect project modules and source files</sub>
-</div>
 
-<br />
 
 <h2 align="center">I turn difficult ideas into useful software.</h2>
 
@@ -26,8 +21,7 @@
   <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
   <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
   <a href="#engineering-principles">Engineering principles</a> &nbsp;·&nbsp;
-  <a href="#activity">Activity</a> &nbsp;·&nbsp;
-  <a href="https://mananmodi1487.github.io/mananmodi1487/">3D System Atlas</a>
+  <a href="#activity">Activity</a>
 </p>
 
 ---
