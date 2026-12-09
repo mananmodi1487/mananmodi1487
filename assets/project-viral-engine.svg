@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">Viral Engine Commons project illustration</title><desc id="d">A command-line evidence analysis interface with a connected four-stage evaluation pipeline.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101715"/><stop offset="1" stop-color="#18211d"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#d6f19d"/><stop offset="1" stop-color="#81bd7a"/></linearGradient>
+ <linearGradient id="terminal" x2="0" y2="1"><stop stop-color="#1c2a22"/><stop offset="1" stop-color="#0d1511"/></linearGradient>
+</defs>
+<rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+<text x="64" y="58" fill="#a7c98d" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">04 / LOCAL-FIRST OPEN-SOURCE TOOLING</text>
+<text x="64" y="105" fill="#f3f5ef" font-family="Arial,sans-serif" font-size="36" font-weight="700">VIRAL ENGINE COMMONS</text>
+<text x="64" y="137" fill="#aab8ac" font-family="Arial,sans-serif" font-size="17">Make every assessment explainable. Keep the evidence close.</text>
+<g transform="translate(610 50)">
+ <rect x="0" y="0" width="520" height="322" rx="15" fill="url(#terminal)" stroke="#627b67" stroke-opacity=".8"/>
+ <path d="M0 44H520" stroke="#64796a" opacity=".45"/>
+ <circle cx="23" cy="22" r="5" fill="#b9e28c"/><circle cx="42" cy="22" r="5" fill="#657b6b"/><circle cx="61" cy="22" r="5" fill="#657b6b"/>
+ <text x="25" y="78" fill="#9cba91" font-family="Consolas,monospace" font-size="13">$ viral-engine analyze brief.md --offline</text>
+ <text x="25" y="112" fill="#e5eee2" font-family="Consolas,monospace" font-size="14">ATTEMPT QUALITY INDEX</text>
+ <text x="476" y="112" fill="#d4f19d" font-family="Consolas,monospace" font-size="22" text-anchor="end">/ 1000</text>
+ <rect x="25" y="129" width="470" height="10" rx="5" fill="#34453a"/>
+ <rect x="25" y="129" width="292" height="10" rx="5" fill="url(#accent)"/>
+ <text x="25" y="166" fill="#8e9e90" font-family="Consolas,monospace" font-size="11">EVIDENCE</text>
+ <text x="175" y="166" fill="#8e9e90" font-family="Consolas,monospace" font-size="11">CONFIDENCE</text>
+ <text x="345" y="166" fill="#8e9e90" font-family="Consolas,monospace" font-size="11">ACTION</text>
+ <g fill="#c8d7c6" font-family="Consolas,monospace" font-size="12">
+  <text x="25" y="193">category clarity</text><text x="175" y="193">medium</text><text x="345" y="193">reframe</text>
+  <text x="25" y="224">proof readiness</text><text x="175" y="224">low</text><text x="345" y="224">add sources</text>
+  <text x="25" y="255">reader relevance</text><text x="175" y="255">high</text><text x="345" y="255">test message</text>
+ </g>
+ <path d="M25 272H495" stroke="#536b59" stroke-opacity=".6"/>
+ <text x="25" y="299" fill="#bfe28e" font-family="Consolas,monospace" font-size="12">NO PREDICTION  ·  NO TELEMETRY  ·  OFFLINE</text>
+</g>
+<text x="64" y="380" fill="#8fa08f" font-family="Consolas,monospace" font-size="13" letter-spacing="2">TYPESCRIPT  /  CLI  /  PUBLIC EVIDENCE</text>
+</svg>
