@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
+  <title id="title">How I build</title>
+  <desc id="desc">Four connected isometric blocks representing explore, build, verify, and iterate.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111817"/>
+      <stop offset="1" stop-color="#0d1211"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7f59a"/>
+      <stop offset="1" stop-color="#91c96c"/>
+    </linearGradient>
+    <filter id="drop" x="-40%" y="-40%" width="180%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="998" height="208" rx="18" fill="url(#panel)" stroke="#344239"/>
+  <path d="M60 166H940" stroke="#728078" stroke-opacity=".3" stroke-dasharray="3 7"/>
+  <g transform="translate(115 35)">
+    <ellipse cx="65" cy="127" rx="70" ry="10" fill="#000" opacity=".55" filter="url(#drop)"/>
+    <path d="M0 54L65 17L130 54L65 91Z" fill="url(#top)" stroke="#e4f7c5"/>
+    <path d="M0 54L65 91V132L0 95Z" fill="#456b4e" stroke="#6f9b6b"/>
+    <path d="M65 91L130 54V95L65 132Z" fill="#2d4936" stroke="#688a63"/>
+    <circle cx="65" cy="55" r="17" fill="#1b2b20" stroke="#d3f2a0" stroke-width="2"/>
+    <text x="65" y="61" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#d3f2a0" text-anchor="middle" font-weight="700">01</text>
+    <text x="65" y="158" fill="#ecf2e9" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">EXPLORE</text>
+  </g>
+  <g transform="translate(350 35)">
+    <ellipse cx="65" cy="127" rx="70" ry="10" fill="#000" opacity=".55" filter="url(#drop)"/>
+    <path d="M0 54L65 17L130 54L65 91Z" fill="#9fd6ad" stroke="#d5f2db"/>
+    <path d="M0 54L65 91V132L0 95Z" fill="#386b56" stroke="#6aa386"/>
+    <path d="M65 91L130 54V95L65 132Z" fill="#25493d" stroke="#679985"/>
+    <path d="M39 57L65 42L91 57L65 72Z" fill="#172720" stroke="#a5dfb4" stroke-width="2"/>
+    <text x="65" y="61" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#e2f6e6" text-anchor="middle" font-weight="700">02</text>
+    <text x="65" y="158" fill="#ecf2e9" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">BUILD</text>
+  </g>
+  <g transform="translate(585 35)">
+    <ellipse cx="65" cy="127" rx="70" ry="10" fill="#000" opacity=".55" filter="url(#drop)"/>
+    <path d="M0 54L65 17L130 54L65 91Z" fill="#c2d6bd" stroke="#e2efe0"/>
+    <path d="M0 54L65 91V132L0 95Z" fill="#667d65" stroke="#99b194"/>
+    <path d="M65 91L130 54V95L65 132Z" fill="#3c5140" stroke="#869d80"/>
+    <path d="M47 55L60 68L85 43" fill="none" stroke="#213c2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="65" y="61" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#f3f8ee" text-anchor="middle" font-weight="700">03</text>
+    <text x="65" y="158" fill="#ecf2e9" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">VERIFY</text>
+  </g>
+  <g transform="translate(820 35)">
+    <ellipse cx="65" cy="127" rx="70" ry="10" fill="#000" opacity=".55" filter="url(#drop)"/>
+    <path d="M0 54L65 17L130 54L65 91Z" fill="#d0ed99" stroke="#e9f7cc"/>
+    <path d="M0 54L65 91V132L0 95Z" fill="#5b7d4d" stroke="#8cae6e"/>
+    <path d="M65 91L130 54V95L65 132Z" fill="#384e36" stroke="#7d9b65"/>
+    <path d="M50 45A19 19 0 1 1 46 67" fill="none" stroke="#263a25" stroke-width="4" stroke-linecap="round"/>
+    <path d="M41 44L51 42L49 53" fill="none" stroke="#263a25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="65" y="61" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#f3f8ee" text-anchor="middle" font-weight="700">04</text>
+    <text x="65" y="158" fill="#ecf2e9" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">ITERATE</text>
+  </g>
+  <g stroke="#b7e36b" stroke-width="2" fill="none" opacity=".75">
+    <path d="M250 91H325M485 91H560M720 91H795"/>
+    <path d="M316 84L325 91L316 98M551 84L560 91L551 98M786 84L795 91L786 98"/>
+  </g>
+</svg>
