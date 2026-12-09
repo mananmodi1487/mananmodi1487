@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">Zyvanta project illustration</title><desc id="d">An abstract neural transformer made from isometric layers and connected nodes.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a19"/><stop offset="1" stop-color="#17231f"/></linearGradient>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#d7f2a2"/><stop offset="1" stop-color="#85c47c"/></linearGradient>
+ <linearGradient id="side" x2="0" y2="1"><stop stop-color="#54856a"/><stop offset="1" stop-color="#243f35"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+<circle cx="900" cy="225" r="230" fill="#9ad77f" opacity=".07" filter="url(#glow)"/>
+<text x="64" y="58" fill="#a7c98d" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">02 / LANGUAGE MODEL RESEARCH</text>
+<text x="64" y="105" fill="#f3f5ef" font-family="Arial,sans-serif" font-size="36" font-weight="700">ZYVANTA</text>
+<text x="64" y="137" fill="#aab8ac" font-family="Arial,sans-serif" font-size="17">A small Transformer built from the fundamentals up.</text>
+<g transform="translate(610 62)">
+ <g stroke="#a9d987" stroke-opacity=".5" stroke-width="2" fill="none">
+  <path d="M80 85L180 42L280 86L380 42L480 86"/>
+  <path d="M80 175L180 132L280 176L380 132L480 176"/>
+  <path d="M80 85L80 175M180 42L180 132M280 86L280 176M380 42L380 132M480 86L480 176"/>
+  <path d="M80 85L280 176M180 42L380 132M280 86L480 176"/>
+ </g>
+ <g fill="#15261d" stroke="url(#top)" stroke-width="3">
+  <circle cx="80" cy="85" r="17"/><circle cx="180" cy="42" r="17"/><circle cx="280" cy="86" r="17"/><circle cx="380" cy="42" r="17"/><circle cx="480" cy="86" r="17"/>
+  <circle cx="80" cy="175" r="17"/><circle cx="180" cy="132" r="17"/><circle cx="280" cy="176" r="17"/><circle cx="380" cy="132" r="17"/><circle cx="480" cy="176" r="17"/>
+ </g>
+ <g fill="#d6f2a3">
+  <circle cx="80" cy="85" r="5"/><circle cx="180" cy="42" r="5"/><circle cx="280" cy="86" r="5"/><circle cx="380" cy="42" r="5"/><circle cx="480" cy="86" r="5"/>
+  <circle cx="80" cy="175" r="5"/><circle cx="180" cy="132" r="5"/><circle cx="280" cy="176" r="5"/><circle cx="380" cy="132" r="5"/><circle cx="480" cy="176" r="5"/>
+ </g>
+ <g transform="translate(146 235)">
+  <path d="M0 26L124 0L248 26L124 52Z" fill="url(#top)" stroke="#e2f4c1"/>
+  <path d="M0 26L124 52V88L0 62Z" fill="#4d795e" stroke="#7daa7a"/>
+  <path d="M124 52L248 26V62L124 88Z" fill="url(#side)" stroke="#6c9a78"/>
+  <path d="M30 26L124 7L218 26" stroke="#f0ffdb" stroke-opacity=".7" fill="none"/>
+  <text x="124" y="43" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#1b2e20" font-weight="700">TRANSFORMER</text>
+ </g>
+</g>
+<text x="64" y="380" fill="#8fa08f" font-family="Consolas,monospace" font-size="13" letter-spacing="2">PYTHON  /  PYTORCH  /  BYTE-LEVEL BPE</text>
+</svg>
